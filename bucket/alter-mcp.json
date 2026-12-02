@@ -6,7 +6,7 @@
     "architecture": {
         "64bit": {
             "url": "https://github.com/VISIALIS/alter/releases/download/v2.2.0/alter-mcp-windows-x64.exe",
-            "hash": "bd5a9feb856eaa29cf2ff998083eddcecbf6ce822a76114d3afa6fb17ed27ad7",
+            "hash": "7432da082b912665aff2e41971061768e1507801ffb0a22392301788bbc84f3f",
             "bin": [
                 [
                     "alter-mcp-windows-x64.exe",
@@ -16,7 +16,7 @@
         },
         "arm64": {
             "url": "https://github.com/VISIALIS/alter/releases/download/v2.2.0/alter-mcp-windows-arm64.exe",
-            "hash": "1ee05d68d69a1d14972b51fe78391903e30c21eb615c4c19e9577dea6565eed4",
+            "hash": "f2139f073bdac25e7a9e9308c4af12bf59971d1ca5da2e4e462d739f9b2f0939",
             "bin": [
                 [
                     "alter-mcp-windows-arm64.exe",

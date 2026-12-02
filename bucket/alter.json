@@ -10,7 +10,7 @@
         },
         "arm64": {
             "url": "https://github.com/VISIALIS/alter/releases/download/v2.2.0/Alter-2.2.0-windows-arm64.zip",
-            "hash": "6aec98534947df1a5808164ef61223ad4379fa7534abb52418780515d6429d0f"
+            "hash": "526451bff3fc1aa2d5d4b7545ed5fc3de86d17a6769ad10680a0adf2d232bc8c"
         }
     },
     "extract_dir": "",
