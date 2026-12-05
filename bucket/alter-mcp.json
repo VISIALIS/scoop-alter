@@ -1,12 +1,12 @@
 {
-    "version": "2.4.11",
+    "version": "2.4.12",
     "description": "Alter MCP server — Expose Alter classification to AI agents via the Model Context Protocol (Claude, Cursor, OpenCode, Gemini).",
     "homepage": "https://alter.visialis.fr",
     "license": "Proprietary",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/VISIALIS/alter/releases/download/v2.4.11/alter-mcp-windows-x64.exe",
-            "hash": "a3078877240f43ab0669b3c43e49e4e0f63b7779456374efaa5ce980fb8ab50c",
+            "url": "https://github.com/VISIALIS/alter/releases/download/v2.4.12/alter-mcp-windows-x64.exe",
+            "hash": "6d04c76fdba2e106eb37c3eda31f724ad057c00ca8ee5646c3047b52b3675eaa",
             "bin": [
                 [
                     "alter-mcp-windows-x64.exe",
