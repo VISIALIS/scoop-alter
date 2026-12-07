@@ -1,12 +1,12 @@
 {
-    "version": "2.11.0",
+    "version": "2.11.1",
     "description": "Alter CLI — Classify EVM addresses with structured detection (proxies, tokens, lending pools, DAOs).",
     "homepage": "https://alter.visialis.fr",
     "license": "Proprietary",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/VISIALIS/alter/releases/download/v2.11.0/alter-cli-windows-x64.exe",
-            "hash": "9e539a1f862c7f6097a8542e142e1e37515764cf2e2bf655bd0683e8db5693af",
+            "url": "https://github.com/VISIALIS/alter/releases/download/v2.11.1/alter-cli-windows-x64.exe",
+            "hash": "962c2cfe58ea1f9d0aaf3a4439858501532749a0fc182fab3ff2271b919bb8f1",
             "bin": [
                 [
                     "alter-cli-windows-x64.exe",
