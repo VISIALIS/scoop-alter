@@ -1,12 +1,12 @@
 {
-    "version": "2.20.1",
+    "version": "2.20.2",
     "description": "Alter Desktop — GUI for classifying EVM addresses (Flutter desktop app).",
     "homepage": "https://alter.visialis.fr",
     "license": "Proprietary",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/VISIALIS/alter/releases/download/v2.20.1/Alter-2.20.1-windows.zip",
-            "hash": "c091a744de93a78198ff904cbf2a19418a8f1d17af15ca8e94fdd2d043f582c0"
+            "url": "https://github.com/VISIALIS/alter/releases/download/v2.20.2/Alter-2.20.2-windows.zip",
+            "hash": "cd184a06c45f2bc31d6c6ecdade42af96a61c88f9cc6567349a6c5ea02cf460d"
         }
     },
     "extract_dir": "",
